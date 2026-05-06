@@ -1,0 +1,14 @@
+import "server-only";
+import { StackServerApp } from "@stackframe/stack";
+
+export const stackServerApp = new StackServerApp({
+  tokenStore: "nextjs-cookie",
+  urls: {
+    signIn: "/handler/sign-in",
+    signUp: "/handler/sign-up",
+    afterSignIn: "/chat",
+    afterSignUp: "/onboarding",
+    afterSignOut: "/",
+    home: "/",
+  },
+});
